@@ -2,25 +2,23 @@
 
 A simple Neovim plugin for markdown related utilities.
 
-## 🚀Features
+## 🚀 Features
 
 1. Create markdown links from visual selection with URL in clipboard.
 2. Get URL from a markdown link.
 
-## 🛠Installation
+## 🛠 Installation
 
 Using `lazy.nvim`:
 
 ```lua
-use {
-    'uyaaaaaa/markdown-util.nvim',
-    config = function()
-        require('markdown-util').setup()
-    end
+{
+    "uyaaaaaa/markdown-util.nvim",
+    opts = {},
 }
 ```
 
-## Usage
+## ✅ Usage
 
 ### 1. Create a markdown link
 
@@ -49,7 +47,7 @@ vim.keymap.set("n", "<leader>gl", function()
 end, { silent = true, desc = "Get link URL" })
 ```
 
-## ⚙️Configuration
+## ⚙️ Configuration
 
 This plugin does not have any configuration options yet. The `setup()` function is there for future extensions.
 
